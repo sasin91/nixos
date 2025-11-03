@@ -6,7 +6,7 @@
 
   programs.git.enable = true;
   programs.git.userName = "lotd";
-  programs.git.userEmail = "lotd.kerwin.hansen@gmail.com";
+  programs.git.userEmail = "jonas.kerwin.hansen@gmail.com";
 
   programs.zsh.enable = true;
   programs.zsh.oh-my-zsh.enable = true;
